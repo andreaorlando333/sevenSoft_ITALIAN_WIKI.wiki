@@ -1,1 +1,3 @@
-Welcome to the sevenSoft_ITALIAN_WIKI wiki!
+Benvenuto nella wiki di **sevenSoft**!
+
+Per iniziare, seleziona un'opzione dal **menu "pages" sulla destra**  ➡️
