@@ -1,0 +1,1 @@
+[Anche disponibile in Inglese! 🇬🇧 Clicca qui](https://github.com/andreaorlando333/PCTO-sevenSoft/wiki)
