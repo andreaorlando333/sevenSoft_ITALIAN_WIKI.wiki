@@ -8,9 +8,9 @@ Aggiungere Python al **PATH di sistema**.
 
 Cartella `Bowler_BETA` contenente:
 
-File `start.bat`, Cartella `Game` e Cartella `openCV`.
+File `Start.bat`, Cartella `Game` e Cartella `openCV`.
 
-6. Eseguire il file `start.bat`
+6. Eseguire il file `Start.bat`
 7. Attendere il caricamento di **Processing** e di **Python / OpenCv**.
 8. Una volta comparsa la finestra della webcam, cliccare sul tasto **Play** in Processing.
 
