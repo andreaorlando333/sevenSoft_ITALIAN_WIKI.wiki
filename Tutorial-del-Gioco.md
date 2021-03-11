@@ -15,3 +15,14 @@ File `start.bat`, Cartella `Game` e Cartella `openCV`.
 8. Una volta comparsa la finestra della webcam, cliccare sul tasto **Play** in Processing.
 
 -- da completare --
+
+## Raccomandazioni
+Posizionarsi ad **almeno un metro** dalla webcam, e assicurarsi che il proprio volto sia ben visibile e ben illuminato. Il gioco riconoscerà il volto automaticamente. Assicurarsi di avere la webcam funzionante e non attiva in altri processi di sistema (ad esempio: Google Meet).
+
+![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/raccomandedDistance.png)
+
+Se durante il gioco appare questo simbolo, c'è un problema con la webcam. Assicurarsi di avere la camera accesa e provare a cambiare posizione per rendere il volto visibile.
+
+![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/erroreWebcam.png)
+
+In caso di errori, **prova a riavviare il gioco**.
