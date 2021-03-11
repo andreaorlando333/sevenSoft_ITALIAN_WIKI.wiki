@@ -14,6 +14,8 @@ File `Start.bat`, Cartella `Game` e Cartella `openCV`.
 7. Attendere il caricamento di **Processing** e di **Python / OpenCv**.
 8. Una volta comparsa la finestra della webcam, cliccare sul tasto **Play** in Processing.
 
+**Importante:** Il gioco **non funziona** se non è prima stato avviato il software di tracking openCV!
+
 ## Come giocare
 Usare il movimento del busto per muovere il cannone e sparare ai meteoriti prima che colpiscano il castello.
  
