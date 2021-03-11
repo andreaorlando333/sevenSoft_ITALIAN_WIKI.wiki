@@ -14,7 +14,14 @@ File `Start.bat`, Cartella `Game` e Cartella `openCV`.
 7. Attendere il caricamento di **Processing** e di **Python / OpenCv**.
 8. Una volta comparsa la finestra della webcam, cliccare sul tasto **Play** in Processing.
 
--- da completare --
+## Come giocare
+Usare il movimento del busto per muovere il cannone e sparare ai meteoriti prima che colpiscano il castello!
+ 
+Hai a disposizione **3 punti vita**. Per vincere, realizza il punteggio più alto!
+
+![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/3cuori.png)
+
+I punti vita sono indicati dai cuori. Se i cuori finiscono, il gioco termina.
 
 ## Raccomandazioni
 Posizionarsi ad **almeno un metro** dalla webcam, e assicurarsi che il proprio volto sia ben visibile e ben illuminato. Il gioco riconoscerà il volto automaticamente. Assicurarsi di avere la webcam funzionante e non attiva in altri processi di sistema (ad esempio: Google Meet).
