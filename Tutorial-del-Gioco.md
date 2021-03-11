@@ -15,7 +15,7 @@ File `Start.bat`, Cartella `Game` e Cartella `openCV`.
 8. Una volta comparsa la finestra della webcam, cliccare sul tasto **Play** in Processing.
 
 ## Come giocare
-Usare il movimento del busto per muovere il cannone e sparare ai meteoriti prima che colpiscano il castello!
+Usare il movimento del busto per muovere il cannone e sparare ai meteoriti prima che colpiscano il castello.
  
 Hai a disposizione **3 punti vita**. Per vincere, realizza il punteggio più alto!
 
